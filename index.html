@@ -168,9 +168,9 @@ footer{border-top:1px solid var(--b1);padding:40px 24px;text-align:center;positi
 .contact-field input,.contact-field textarea,.contact-field select{background:var(--bg);border:1px solid var(--b1);border-radius:6px;padding:14px 16px;font-family:'Manrope',sans-serif;font-size:14px;color:var(--t1);transition:border-color 0.2s;width:100%;outline:none;resize:vertical;}
 .contact-field input:focus,.contact-field textarea:focus,.contact-field select:focus{border-color:var(--acc);}
 .contact-field textarea{min-height:120px;}
-.contact-submit{background:var(--acc);color:#000;font-family:'Manrope',sans-serif;font-weight:800;font-size:15px;padding:16px 32px;border-radius:6px;border:none;cursor:pointer;transition:all 0.2s;text-align:center;}
+.contact-submit{background:var(--acc);color:#000;font-family:'Manrope',sans-serif;font-weight:800;font-size:15px;padding:16px 32px;border-radius:6px;border:none;cursor:pointer;transition:all 0.2s;width:100%;}
 .contact-submit:hover{background:#00e878;box-shadow:0 0 30px #00FF8750;}
-.contact-note{font-family:'DM Mono',monospace;font-size:11px;color:var(--t3);text-align:center;margin-top:8px;}
+.contact-note{font-family:'DM Mono',monospace;font-size:11px;color:var(--t3);text-align:center;}
 </style>
 </head>
 <body>
@@ -199,19 +199,19 @@ footer{border-top:1px solid var(--b1);padding:40px 24px;text-align:center;positi
   <div class="section-inner" style="max-width:700px;">
     <div class="section-tag" style="text-align:center;">Contact</div>
     <h2 class="section-title" style="text-align:center;">GET IN<br><span style="color:var(--acc);">TOUCH</span></h2>
-    <p class="section-sub" style="text-align:center;margin:0 auto;">Questions about the product, refund requests, or just want to say hi — send a message and I'll get back to you.</p>
-    <form class="contact-form" action="https://formspree.io/f/xpwzgkdo" method="POST">
+    <p class="section-sub" style="text-align:center;margin:0 auto;">Questions, refund requests, or anything else — send a message and I'll get back to you within 24 hours.</p>
+    <form class="contact-form" action="https://formspree.io/f/mpqkwgge" method="POST">
       <div class="contact-field">
-        <label for="contact-name">Your Name</label>
-        <input type="text" id="contact-name" name="name" placeholder="Jake M." required/>
+        <label for="c-name">Your Name</label>
+        <input type="text" id="c-name" name="name" placeholder="Jake M." required/>
       </div>
       <div class="contact-field">
-        <label for="contact-email">Your Email</label>
-        <input type="email" id="contact-email" name="email" placeholder="you@email.com" required/>
+        <label for="c-email">Your Email</label>
+        <input type="email" id="c-email" name="email" placeholder="you@email.com" required/>
       </div>
       <div class="contact-field">
-        <label for="contact-subject">Subject</label>
-        <select id="contact-subject" name="subject">
+        <label for="c-subject">Subject</label>
+        <select id="c-subject" name="subject">
           <option value="General question">General question</option>
           <option value="Refund request">Refund request</option>
           <option value="Bug report">Bug report</option>
@@ -220,11 +220,11 @@ footer{border-top:1px solid var(--b1);padding:40px 24px;text-align:center;positi
         </select>
       </div>
       <div class="contact-field">
-        <label for="contact-message">Message</label>
-        <textarea id="contact-message" name="message" placeholder="Your message here..." required></textarea>
+        <label for="c-message">Message</label>
+        <textarea id="c-message" name="message" placeholder="Your message here..." required></textarea>
       </div>
       <button type="submit" class="contact-submit">Send Message →</button>
-      <p class="contact-note">I'll reply to your email within 24 hours.</p>
+      <p class="contact-note">I'll reply within 24 hours.</p>
     </form>
   </div>
 </section>
